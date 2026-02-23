@@ -1,0 +1,32 @@
+{
+  "name": "css",
+  "version": "1.0.0",
+  "description": "A comprehensive, token-based CSS framework featuring components, utilities, and animation effects. Built with design tokens for consistency and maintainability.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "postcss volt/volt.css -o dist/**.css",
+    "watch:css": "postcss volt/volt.css -o dist/**.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yousef-Maghrabi/css.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Yousef-Maghrabi/css/issues"
+  },
+  "homepage": "https://github.com/Yousef-Maghrabi/css#readme",
+  "devDependencies": {
+    "@fullhuman/postcss-purgecss": "^8.0.0",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.24",
+    "cssnano": "^7.1.2",
+    "postcss-import": "^16.1.1"
+  }
+}
