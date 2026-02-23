@@ -1,32 +1,29 @@
 {
   "name": "css",
-  "version": "1.0.0",
-  "description": "A comprehensive, token-based CSS framework featuring components, utilities, and animation effects. Built with design tokens for consistency and maintainability.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build:css": "postcss volt/volt.css -o dist/**.css",
-    "watch:css": "postcss volt/volt.css -o dist/**.css --watch"
+  "version": "0.1.1",
+  "description": "VoltKit Postcss integration",
+  "homepage": "https://github.com/Yousef-Maghrabi/css#readme",
+  "bugs": {
+    "url": "https://github.com/Yousef-Maghrabi/css/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Yousef-Maghrabi/css.git"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/Yousef-Maghrabi/css/issues"
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "postcss src/**/*.css --dir dist/",
+    "watch:css": "postcss src/**/*.css --dir dist/ --watch"
   },
-  "homepage": "https://github.com/Yousef-Maghrabi/css#readme",
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^8.0.0",
-    "postcss": "^8.5.6",
-    "postcss-cli": "^11.0.1"
-  },
-  "dependencies": {
     "autoprefixer": "^10.4.24",
     "cssnano": "^7.1.2",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
     "postcss-import": "^16.1.1"
   }
 }

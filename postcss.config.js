@@ -1,28 +1,16 @@
-// postcss.config.js
-module.exports = { 
-  contents: { 
-
-  }, 
-  plugins: [
-    // Add your PostCSS plugins here
-    require("cssnano"),
-
-    require('autoprefixer'), // Example plugin: automatically adds vendor prefixes
-    require('postcss-import') // Example plugin: handles CSS @import rules
-  ],
-};
 const purgecss = require('@fullhuman/postcss-purgecss');
+const postcssImport = require('postcss-import');
+const autoprefixer = require('autoprefixer');
+const cssnano = require('cssnano');
 
 module.exports = {
   plugins: [
-    // ... other plugins (like tailwindcss, autoprefixer, etc.)
+    postcssImport(),
+    autoprefixer(),
     purgecss({
-      content: [
-        './pages/**/*.html',
-      ],
+      content: ['./pages/**/*.html'],
+      defaultExtractor: (content) => content.match(/[A-Za-z0-9-_:/]+/g) || [],
     }),
-    require("cssnano"),
-    require('autoprefixer'), // Example plugin: automatically adds vendor prefixes
-    require('postcss-import') // Example plugin: handles CSS @import rules
+    ...(process.env.NODE_ENV === 'production' ? [cssnano()] : []),
   ],
 };
