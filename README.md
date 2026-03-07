@@ -24,5 +24,8 @@ CSS Architecture to build entprise apps professionaly
  create files in /voltkit/components/name.css  
  import the file in voltkit.css 
 
-## Rules 
- - Don't apply component styles seperately example `class="c-btn c-btn-lg c-btn-primary c-btn-disabled"` instead `class="c-btn-lg--primary:disabled"` 
+## Rules -> read `rules.md`
+
+
+## Important Notes
+- Caution ⚠️: the current version is mainly for NextJs but can be edited for other stacks
